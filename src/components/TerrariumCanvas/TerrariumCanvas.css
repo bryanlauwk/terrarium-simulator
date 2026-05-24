@@ -1,0 +1,30 @@
+.canvas-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8f0e8;
+  position: relative;
+  overflow: hidden;
+}
+
+.terrarium-canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  cursor: pointer;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.canvas-hint {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 7px;
+  color: #4a7c3f;
+  background: rgba(240, 244, 240, 0.9);
+  border: 2px solid #b0c4b0;
+  padding: 6px 12px;
+  white-space: nowrap;
+}

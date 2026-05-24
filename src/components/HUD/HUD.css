@@ -1,0 +1,72 @@
+.hud {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.hud-biodiv {
+  background: rgba(27, 42, 27, 0.85);
+  border: 2px solid #2d4a2d;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.hud-label {
+  font-size: 6px;
+  color: #81c784;
+  letter-spacing: 1px;
+}
+
+.hud-score {
+  font-size: 14px;
+  color: #a5d6a7;
+}
+
+.hud-species {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  justify-content: center;
+}
+
+.species-badge {
+  font-size: 12px;
+}
+
+.hud-moisture {
+  background: rgba(27, 42, 27, 0.85);
+  border: 2px solid #2d4a2d;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.moisture-bar-outer {
+  width: 14px;
+  height: 60px;
+  background: #263238;
+  border: 2px solid #37474f;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.moisture-bar-inner {
+  width: 100%;
+  transition: height 0.5s ease, background 0.5s ease;
+}
+
+.hud-moisture-val {
+  font-size: 6px;
+  color: #81c784;
+}

@@ -1,0 +1,91 @@
+.bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1b2a1b;
+  border-top: 3px solid #2d4a2d;
+  padding: 0 16px;
+  height: 44px;
+}
+
+.bottom-left, .bottom-right, .bottom-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bottom-label {
+  font-size: 7px;
+  color: #a5d6a7;
+}
+
+.bottom-divider {
+  color: #4a7c3f;
+  font-size: 10px;
+}
+
+.bottom-month {
+  font-size: 7px;
+  color: #81c784;
+}
+
+.go-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  padding: 6px 16px;
+  background: #4a7c3f;
+  color: #fff;
+  border: 2px solid #2d5523;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 #1d3d16;
+  letter-spacing: 1px;
+}
+
+.go-btn:hover {
+  background: #5a9c4f;
+}
+
+.go-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #1d3d16;
+}
+
+.go-btn:disabled {
+  background: #424242;
+  border-color: #263238;
+  box-shadow: 3px 3px 0 #1a1a1a;
+  cursor: not-allowed;
+  color: #757575;
+}
+
+.go-btn.pause {
+  background: #e65100;
+  border-color: #bf360c;
+  box-shadow: 3px 3px 0 #7f2500;
+}
+
+.speed-btns {
+  display: flex;
+  gap: 4px;
+}
+
+.speed-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  padding: 4px 6px;
+  background: #263238;
+  color: #90a4ae;
+  border: 2px solid #37474f;
+  cursor: pointer;
+}
+
+.speed-btn.active {
+  background: #37474f;
+  color: #e0f2f1;
+  border-color: #80cbc4;
+}
+
+.speed-btn:hover {
+  background: #37474f;
+  color: #b2dfdb;
+}
